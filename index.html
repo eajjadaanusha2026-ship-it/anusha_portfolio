@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Anusha | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(
+                135deg,
+                #0f766e,
+                #134e4a,
+                #a16207,
+                #064e3b
+            );
+            background-size: 200% 200%;
+            animation: gradientBG 14s ease infinite;
+            color: #ffffff;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .profile-pic {
+            width: 160px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fde68a;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        section {
+            background: #ffffff;
+            color: #1f2937;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 45px;
+            border-radius: 16px;
+            box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            color: #0f766e;
+        }
+
+        .about p {
+            text-align: center;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        /* Skills */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-box {
+            background: linear-gradient(135deg, #0f766e, #a16207);
+            color: #ffffff;
+            padding: 14px;
+            text-align: center;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        /* Projects & Events Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #f9fafb;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: #0f766e;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 12px 0;
+            font-weight: 500;
+        }
+
+        .contact a {
+            color: #a16207;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            color: #0f766e;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            opacity: 0.85;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="profile.jpeg" alt="Anusha Profile Picture" class="profile-pic">
+        <h1>Anusha Eajjada</h1>
+        <p>Data Science Student</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            I am Anusha, a passionate Data Science student with a strong foundation in Python,
+            Java, machine learning, and web technologies. I enjoy analyzing data and building
+            efficient, professional applications.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Technical Skills</h2>
+        <div class="skills">
+            <div class="skill-box">Python</div>
+            <div class="skill-box">Java</div>
+            <div class="skill-box">HTML & CSS</div>
+            <div class="skill-box">Web Technologies</div>
+            <div class="skill-box">MySQL</div>
+            <div class="skill-box">PHP</div>
+            <div class="skill-box">OOPS</div>
+            <div class="skill-box">Basic DSA</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div class="grid">
+
+            <div class="card">
+                <img src="project2.jpeg" alt="Signature Verification">
+                <div class="card-content">
+                    <h3>Signature Verification System</h3>
+                    <p>Deep learning-based system using Python and TensorFlow to detect forged signatures.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="project3.jpeg" alt="Tourism Website">
+                <div class="card-content">
+                    <h3>Australia Tourism Website</h3>
+                    <p>Responsive tourism website built using HTML and CSS.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="project1.png" alt="Pixabay Clone">
+                <div class="card-content">
+                    <h3>Pixabay Web Clone</h3>
+                    <p>Functional Pixabay clone using HTML, CSS, and Pixabay API.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Events & Activities</h2>
+        <div class="grid">
+
+            <div class="card">
+                <img src="event3.jpeg" alt="State Parade">
+                <div class="card-content">
+                    <h3>State Parade Participation</h3>
+                    <p>
+                        Proudly participated in the State Parade, demonstrating discipline,
+                        teamwork, and commitment at a state-level event.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="event2.jpeg" alt="Hackathon">
+                <div class="card-content">
+                    <h3>24-Hour Hackathon</h3>
+                    <p>
+                        Actively participated in a 24-hour hackathon, collaborating with a team
+                        to develop innovative solutions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>📧 <a href="mailto:eajjadaanusha2026@gmail.com">eajjadaanusha2026@gmail.com</a></p>
+        <p>📞 <a href="tel:+919381514997">+91 9381514997</a></p>
+        <p>💻 <a href="https://github.com/eajjadaanusha2026-ship-it" target="_blank">GitHub</a></p>
+        <p>🔗 <a href="https://www.linkedin.com/in/eajjada-anusha-a372112b3" target="_blank">LinkedIn</a></p>
+    </section>
+
+    <footer>
+        © 2026 Anusha Eajjada | Portfolio
+    </footer>
+
+</body>
+</html>
